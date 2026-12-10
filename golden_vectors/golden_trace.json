@@ -1,0 +1,172 @@
+{
+  "digit_0": {
+    "true_label": 0,
+    "predicted_label": 0,
+    "hex_file": "input_digit0.hex",
+    "logits": [
+      9.075,
+      -16.901,
+      -4.863,
+      -9.578,
+      -4.85,
+      -1.777,
+      1.057,
+      -6.519,
+      -5.671,
+      -2.137
+    ]
+  },
+  "digit_1": {
+    "true_label": 1,
+    "predicted_label": 1,
+    "hex_file": "input_digit1.hex",
+    "logits": [
+      -2.811,
+      9.996,
+      -3.648,
+      -8.949,
+      -2.265,
+      -4.732,
+      -2.144,
+      -1.186,
+      -3.948,
+      -5.949
+    ]
+  },
+  "digit_2": {
+    "true_label": 2,
+    "predicted_label": 2,
+    "hex_file": "input_digit2.hex",
+    "logits": [
+      1.222,
+      2.487,
+      12.264,
+      -7.079,
+      -9.563,
+      -13.724,
+      -4.908,
+      -4.019,
+      -3.274,
+      -7.162
+    ]
+  },
+  "digit_3": {
+    "true_label": 3,
+    "predicted_label": 3,
+    "hex_file": "input_digit3.hex",
+    "logits": [
+      -5.285,
+      -13.032,
+      -2.026,
+      6.468,
+      -12.521,
+      3.215,
+      -8.34,
+      -12.621,
+      2.303,
+      -2.483
+    ]
+  },
+  "digit_4": {
+    "true_label": 4,
+    "predicted_label": 4,
+    "hex_file": "input_digit4.hex",
+    "logits": [
+      -8.119,
+      -8.078,
+      -7.837,
+      -11.822,
+      10.827,
+      -8.764,
+      -6.243,
+      -3.891,
+      -3.9,
+      5.409
+    ]
+  },
+  "digit_5": {
+    "true_label": 5,
+    "predicted_label": 5,
+    "hex_file": "input_digit5.hex",
+    "logits": [
+      -4.902,
+      -18.453,
+      -7.082,
+      -6.498,
+      -8.833,
+      7.324,
+      5.506,
+      -10.763,
+      0.242,
+      -2.309
+    ]
+  },
+  "digit_6": {
+    "true_label": 6,
+    "predicted_label": 6,
+    "hex_file": "input_digit6.hex",
+    "logits": [
+      2.042,
+      -23.326,
+      -7.196,
+      -12.71,
+      -2.267,
+      -1.049,
+      15.087,
+      -16.536,
+      1.798,
+      -1.756
+    ]
+  },
+  "digit_7": {
+    "true_label": 7,
+    "predicted_label": 7,
+    "hex_file": "input_digit7.hex",
+    "logits": [
+      -10.057,
+      -0.625,
+      -1.729,
+      1.912,
+      -10.742,
+      -6.539,
+      -22.397,
+      15.141,
+      -4.51,
+      4.986
+    ]
+  },
+  "digit_8": {
+    "true_label": 8,
+    "predicted_label": 8,
+    "hex_file": "input_digit8.hex",
+    "logits": [
+      -2.796,
+      -13.225,
+      1.893,
+      0.965,
+      -8.844,
+      -5.338,
+      -8.975,
+      -5.678,
+      7.904,
+      0.821
+    ]
+  },
+  "digit_9": {
+    "true_label": 9,
+    "predicted_label": 9,
+    "hex_file": "input_digit9.hex",
+    "logits": [
+      -15.723,
+      -9.012,
+      -4.204,
+      -4.659,
+      3.613,
+      -4.069,
+      -12.46,
+      -2.784,
+      -2.46,
+      8.855
+    ]
+  }
+}

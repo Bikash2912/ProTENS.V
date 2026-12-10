@@ -1,0 +1,8 @@
+# ProTENS-V V2.0 Minimal Matrix Multiplication Unit Test
+MASK_SET 0xFFFF
+QUANT_CONFIG 0, 1, 0
+SYS_CLEAR 0
+SYS_LOAD 0, 4
+SYS_START
+SYS_DRAIN 0x10000
+HALT

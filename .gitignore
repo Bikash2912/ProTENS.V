@@ -1,0 +1,21 @@
+# Vivado / Simulator build & log artifacts
+xsim.dir/
+sim_run/
+PROTENS_V3/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.runs/
+*.gen/
+*.log
+*.pb
+*.jou
+*.wdb
+*.str
+*.vvp
+.Xil/
+
+# Python cache
+__pycache__/
+*.pyc

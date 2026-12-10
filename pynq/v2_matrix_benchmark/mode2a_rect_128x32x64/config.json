@@ -1,0 +1,16 @@
+{
+  "name": "mode2a_rect_128x32x64",
+  "M": 128,
+  "K": 32,
+  "N": 64,
+  "kernel_K": 32,
+  "wgt_patch_pc": 6,
+  "wgt_patch_base_word": "0x10800000",
+  "num_instructions": 19,
+  "golden_range": [
+    -78,
+    94
+  ],
+  "tile_mode": false,
+  "chunk_rows": null
+}

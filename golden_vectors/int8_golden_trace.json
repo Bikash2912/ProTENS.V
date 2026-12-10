@@ -1,0 +1,172 @@
+{
+  "digit_0": {
+    "true": 0,
+    "predicted": 7,
+    "logits_int8": [
+      -16,
+      16,
+      -6,
+      4,
+      5,
+      -7,
+      -32,
+      21,
+      -18,
+      -17
+    ],
+    "status": "FAIL"
+  },
+  "digit_1": {
+    "true": 1,
+    "predicted": 1,
+    "logits_int8": [
+      -12,
+      20,
+      4,
+      -3,
+      -7,
+      -8,
+      -19,
+      15,
+      -21,
+      -23
+    ],
+    "status": "PASS"
+  },
+  "digit_2": {
+    "true": 2,
+    "predicted": 7,
+    "logits_int8": [
+      -32,
+      19,
+      -11,
+      9,
+      12,
+      -11,
+      -41,
+      21,
+      -24,
+      -21
+    ],
+    "status": "FAIL"
+  },
+  "digit_3": {
+    "true": 3,
+    "predicted": 7,
+    "logits_int8": [
+      -30,
+      11,
+      -3,
+      9,
+      -4,
+      -13,
+      -24,
+      16,
+      -20,
+      -28
+    ],
+    "status": "FAIL"
+  },
+  "digit_4": {
+    "true": 4,
+    "predicted": 7,
+    "logits_int8": [
+      -13,
+      9,
+      4,
+      5,
+      -11,
+      -6,
+      -13,
+      11,
+      -17,
+      -29
+    ],
+    "status": "FAIL"
+  },
+  "digit_5": {
+    "true": 5,
+    "predicted": 1,
+    "logits_int8": [
+      -24,
+      17,
+      -3,
+      -3,
+      -2,
+      -4,
+      -25,
+      7,
+      -20,
+      -16
+    ],
+    "status": "FAIL"
+  },
+  "digit_6": {
+    "true": 6,
+    "predicted": 7,
+    "logits_int8": [
+      -22,
+      11,
+      -5,
+      7,
+      0,
+      -11,
+      -27,
+      13,
+      -21,
+      -17
+    ],
+    "status": "FAIL"
+  },
+  "digit_7": {
+    "true": 7,
+    "predicted": 1,
+    "logits_int8": [
+      -13,
+      15,
+      8,
+      -1,
+      -15,
+      -9,
+      -11,
+      12,
+      -16,
+      -29
+    ],
+    "status": "FAIL"
+  },
+  "digit_8": {
+    "true": 8,
+    "predicted": 7,
+    "logits_int8": [
+      -12,
+      11,
+      3,
+      3,
+      -14,
+      -6,
+      -16,
+      14,
+      -15,
+      -25
+    ],
+    "status": "FAIL"
+  },
+  "digit_9": {
+    "true": 9,
+    "predicted": 7,
+    "logits_int8": [
+      -11,
+      13,
+      6,
+      1,
+      -14,
+      -9,
+      -15,
+      15,
+      -16,
+      -27
+    ],
+    "status": "FAIL"
+  }
+}

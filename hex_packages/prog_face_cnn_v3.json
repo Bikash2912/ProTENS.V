@@ -1,0 +1,6 @@
+{
+  "v3_wide": true,
+  "num_classes": 6,
+  "argmin_force": false,
+  "n_instr": 145
+}

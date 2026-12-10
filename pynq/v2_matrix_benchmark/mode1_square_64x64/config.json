@@ -1,0 +1,16 @@
+{
+  "name": "mode1_square_64x64",
+  "M": 64,
+  "K": 64,
+  "N": 64,
+  "kernel_K": 64,
+  "wgt_patch_pc": 6,
+  "wgt_patch_base_word": "0x10800000",
+  "num_instructions": 19,
+  "golden_range": [
+    -54,
+    52
+  ],
+  "tile_mode": false,
+  "chunk_rows": null
+}
