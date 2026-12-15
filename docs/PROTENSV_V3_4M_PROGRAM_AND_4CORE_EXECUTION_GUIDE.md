@@ -5,7 +5,7 @@
 **Primary Verified Sources:**
 - Program & Builder: [`prog_cascade.s`](../hex_packages/prog_cascade.s), [`build_cascade_4hex.py`](../scripts/build_cascade_4hex.py)
 - Hardware RTL: [`top.v`](../rtl/top.v), [`core_top.v`](../rtl/core_top.v), [`systolic_core_execute.v`](../rtl/systolic_core_execute.v), [`decoder.v`](../rtl/decoder.v), [`shared_activation_ram.v`](../rtl/shared_activation_ram.v), [`core_tile_buffer.v`](../rtl/core_tile_buffer.v), [`global_argmax.v`](../rtl/global_argmax.v)
-- Deployment & TBs: [`run_cascade_pynq.py`](../pynq/run_cascade_pynq.py), [`run_live_webcam_pynq.py`](../pynq/run_live_webcam_pynq.py), [`tb_v3_cascade_pipeline.v`](../tb/tb_v3_cascade_pipeline.v)
+- Deployment & TBs: `Protens-v3.4M/run_cascade_pynq.py`, `Protens-v3.4M/run_live_webcam_pynq.py`, [`tb_v3_cascade_pipeline.v`](../tb/tb_v3_cascade_pipeline.v)
 
 ---
 
@@ -143,7 +143,7 @@ using `QUANT_CONFIG 1, 7` over `784` pixels (`g0_tile_loop`), followed by `SYS_D
 ## Section 4: Stage 3 — 8-Layer Face-CNN (`cnn_d3_ip`) & Side-by-Side Assembly
 
 ### 4.1 Provenance & Layer Summary (`1,886` Learned Parameters)
-Trained offline on our **6-subject face dataset** (`0: Subhransu`, `1: Raghunandan`, `2: Rashmita`, `3: Banoj`, `4: Sasmita`, `5: Snigdha`); FP32 ROM weights extracted from [`hls_source_dat`](../../ProTENS-V_V2.0/custom_cnn_d3/hls_source_dat) into [`quant_manifest.json`](../../ProTENS-V_V2.0/custom_cnn_d3/quantized_int8/quant_manifest.json). All 8 layers run autonomously inside PL BRAM (`275,068` cycles in M4 mode vs `1,096,125` non-M4 = `3.985×` speedup):
+Trained offline on our **6-subject face dataset** (`0: Subhransu`, `1: Raghunandan`, `2: Rashmita`, `3: Banoj`, `4: Sasmita`, `5: Snigdha`); FP32 ROM weights extracted from `ProTENS-V_V2.0/custom_cnn_d3/hls_source_dat` into `ProTENS-V_V2.0/custom_cnn_d3/quantized_int8/quant_manifest.json`. All 8 layers run autonomously inside PL BRAM (`275,068` cycles in M4 mode vs `1,096,125` non-M4 = `3.985×` speedup):
 
 | Cascade / CNN Layer | Transform | Params (`W + B`) | `M0` (`shift=19`) | BRAM Weights / Bias | Microcode Behavior (`prog_cascade.s`, lines 180–316) |
 | :--- | :--- | :---: | :---: | :--- | :--- |
